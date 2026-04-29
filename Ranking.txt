@@ -1,0 +1,11 @@
+3,Ronald,Azul
+9,ewew,Cintia
+4,Ronald,Cintia
+3,Ronald,Cintia
+5,dsds,Cintia
+3,dsds,Azul
+3,dsdss,Azul
+4,dsds,Cintia
+4,dsds,Azul
+3,dssd,Erico
+3,dsdss,Cintia
